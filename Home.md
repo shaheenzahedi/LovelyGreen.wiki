@@ -5,4 +5,4 @@ features:
 * well designed
 
 
-![screen shot](https://www.photobox.co.uk/my/photo/full?photo_id=9733651779)
+![screen shot](http://oi68.tinypic.com/15p1mi1.jpg)
